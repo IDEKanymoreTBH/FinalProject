@@ -1,0 +1,24 @@
+h1, h2, h3, details {
+    text-align: center;
+}
+.thing2 {
+    display: grid;
+    place-items: center;
+}
+input {
+    margin: 20px;
+}
+img {
+    display: block;
+    margin: auto;
+    width: 50%;
+}
+canvas {
+    display: block;
+    margin: 0 auto;
+    background: #00ffff;
+    image-rendering: pixelated;
+}
+details {
+    margin-bottom: 50px;
+}
