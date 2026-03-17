@@ -1,6 +1,6 @@
-let markers = [];
-const ctx = document.getElementById("Image").getContext("2d");
-ctx.scale((window.devicePixelRatio || 1), (window.devicePixelRatio || 1));
+let markers = []; //Markers For Stuff
+const ctx = document.getElementById("Image").getContext("2d"); //AKA CanvasRenderingContext2D
+ctx.scale((window.devicePixelRatio || 1), (window.devicePixelRatio || 1)); //Just Trying To Help :)
 const mapImage = new Image();
 mapImage.src = "SomethingIDK.png";
 mapImage.onload = () => {
@@ -9,11 +9,13 @@ mapImage.onload = () => {
     ctx.imageSmoothingEnabled = false;
     ctx.drawImage(mapImage, 0, 0);
 }
+//This Function Draws Everything Related To The Markers
 function drawAll(markerImage) {
     markers.forEach((marker) => {
         ctx.drawImage(markerImage, marker.sx, marker.sy, marker.sw, marker.sh, marker.dx, marker.dy, marker.dw, marker.dh);
     });
 }
+//This Function Shows Everything Related To Immigration
 function showImmigrationMarkers(toShow) {
     let markerImage = new Image();
     markerImage.src = "markers.png";
@@ -38,6 +40,7 @@ function showImmigrationMarkers(toShow) {
         }
     }
 }
+//eDvRpiQwCyScURm../';,,.-NuviwdMogns
 function showReconstructionMarkers(toShow) {
     let markerImage = new Image();
     let markersLoaded = false;
